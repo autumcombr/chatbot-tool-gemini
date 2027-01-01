@@ -1,0 +1,27 @@
+{
+    "catalog_desc": "Integrate Google Gemini models to power your AI agents and index knowledge bases (RAG).",
+    "guide_title": "Connect your Google Gemini API key in 30 seconds",
+    "guide_desc": "Generate a free API key in Google AI Studio using your Google account and paste it below to enable Gemini models across your agents and flows.",
+    "status_connected": "Key configured",
+    "status_disconnected": "Not configured",
+    "step_1": "Click the button below to open Google AI Studio with your Google account.",
+    "step_2": "Click \"Create API key\" and copy the generated key starting with \"AIza...\".",
+    "step_3": "Paste the key below, click \"Test key\" to validate, and then click \"Save\".",
+    "open_ai_studio_btn": "Open Google AI Studio to create key",
+    "free_tier_badge": "Free tier available",
+    "docs_link": "Official Gemini API key docs",
+    "fields": {
+        "api_key": {
+            "label": "Google Gemini API Key",
+            "hint": "Your key is stored encrypted and used exclusively for your own agents' requests."
+        }
+    },
+    "show_key": "Show key",
+    "hide_key": "Hide key",
+    "test_key_btn": "Test key",
+    "testing_btn": "Validating key...",
+    "test_success": "Valid API key! {count} Gemini models available on your account.",
+    "test_save_hint": "Click \"Save\" below to store this key and start using Gemini in your bots.",
+    "test_error_title": "Could not validate the API key",
+    "test_error_generic": "Please make sure you copied the full API key from Google AI Studio."
+}

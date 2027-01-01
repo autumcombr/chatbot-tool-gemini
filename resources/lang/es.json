@@ -1,0 +1,27 @@
+{
+    "catalog_desc": "Integra los modelos Google Gemini para impulsar tus agentes de IA e indexar bases de conocimiento (RAG).",
+    "guide_title": "Conecta tu clave de Google Gemini en 30 segundos",
+    "guide_desc": "Genera una clave gratuita en Google AI Studio con tu cuenta de Google y pégala abajo para habilitar los modelos Gemini en tus agentes y flujos.",
+    "status_connected": "Clave configurada",
+    "status_disconnected": "No configurada",
+    "step_1": "Haz clic en el botón de abajo para abrir Google AI Studio con tu cuenta de Google.",
+    "step_2": "Haz clic en \"Create API key\" y copia la clave generada que comienza con \"AIza...\".",
+    "step_3": "Pega la clave abajo, haz clic en \"Probar clave\" para validarla y luego en \"Guardar\".",
+    "open_ai_studio_btn": "Abrir Google AI Studio y generar clave",
+    "free_tier_badge": "Nivel gratuito disponible",
+    "docs_link": "Documentación oficial de claves Gemini",
+    "fields": {
+        "api_key": {
+            "label": "Clave de API de Google Gemini",
+            "hint": "Tu clave se almacena cifrada y se utiliza exclusivamente en las solicitudes de tus agentes."
+        }
+    },
+    "show_key": "Mostrar clave",
+    "hide_key": "Ocultar clave",
+    "test_key_btn": "Probar clave",
+    "testing_btn": "Validando clave...",
+    "test_success": "¡Clave válida! {count} modelos Gemini disponibles en tu cuenta.",
+    "test_save_hint": "Haz clic en \"Guardar\" abajo para almacenar esta clave y comenzar a usar Gemini en tus bots.",
+    "test_error_title": "No se pudo validar la clave",
+    "test_error_generic": "Verifica que hayas copiado la clave completa desde Google AI Studio."
+}

@@ -1,0 +1,36 @@
+{
+    "name": "autum/chatbot-tool-gemini",
+    "description": "Google Gemini LLM, Embeddings, and Toolkit package for Autum Chatbot (Google AI Studio BYOK onboarding, credential check, and NeuronAI integration).",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "autum",
+        "chatbot",
+        "tool",
+        "gemini",
+        "google",
+        "llm",
+        "embeddings",
+        "neuron-ai"
+    ],
+    "require": {
+        "php": "^8.2",
+        "autum/chatbot-tool-sdk": "^0.1",
+        "illuminate/http": "^11.0|^12.0",
+        "illuminate/support": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Autum\\Chatbot\\Tools\\Gemini\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Autum\\Chatbot\\Tools\\Gemini\\GeminiServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
